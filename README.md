@@ -4,7 +4,7 @@ Cleaning and exploring 541,909 retail transactions to find where revenue comes f
 
 **Program:** AnalystLab Africa Data Analytics Internship (Week 1)
 **Author:** Danjuma Zainab
-**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+**Tools:** Python, Pandas, NumPy, Matplotlib, Jupyter Notebook
 
 ---
 
